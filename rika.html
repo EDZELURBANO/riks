@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumed by Fire, Embracing the Burn</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(135deg, #8B0000, #000000);
+            color: #FFD700;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.5);
+            border-bottom: 2px solid #FFD700;
+        }
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3em;
+            margin: 0;
+            color: #FF6347;
+        }
+        .dedication {
+            font-size: 1.2em;
+            margin-top: 10px;
+            color: #FFFACD;
+            font-style: italic;
+        }
+        .poem-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(139, 0, 0, 0.8);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255, 99, 71, 0.5);
+            text-align: center;
+        }
+        .poem {
+            font-size: 1.2em;
+            line-height: 1.8;
+            white-space: pre-line;
+            color: #FFFACD;
+        }
+        .flowers {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+        .flower {
+            font-size: 3em;
+            margin: 10px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .flower:hover {
+            transform: scale(1.2);
+        }
+        .interactive {
+            text-align: center;
+            margin: 50px 0;
+        }
+        button {
+            background: #FF6347;
+            color: #000;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #FFD700;
+        }
+        .gallery {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 15px;
+            text-align: center;
+        }
+        .gallery h2 {
+            color: #FF6347;
+        }
+        #imageInput {
+            margin: 20px 0;
+        }
+        #imageContainer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .uploadedImage {
+            max-width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            color: #FFD700;
+        }
+        audio {
+            display: none; /* Hide the audio controls */
+        }
+    </style>
+</head>
+<body>
+<audio autoplay loop>
+    <source src="https://w2.savevids.net/downloads/3274ac29-cccd-4335-8410-b224d865c7a0/05%20West%20Coast%20Ultraviolence%20Deluxe%20Edition.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+    <h1>Consumed by Fire, Embracing the Burn</h1>
+    <div class="dedication">Dedicated to Rika Alfonso</div>
+</header>
+
+<div class="poem-container">
+    <div class="poem">
+        I was consumed by your fire
+        by the blaze of your anger,
+        the heat of your hurt.
+        Yet I do not turn away.
+        I embrace the burn.
+
+        For in your flames, I see proof
+        proof that you still care.
+        If no spark had risen,
+        if silence had smothered all,
+        then truly, there would be nothing left to burn.
+
+        I was the one who fed the fire.
+        Instead of adding careful logs,
+        I poured fuel recklessly, unthinkingly
+        and the flames rose higher,
+        devouring everything in their reach.
+
+        Still, I embrace it.
+        Because even in destruction,
+        there was warmth.
+        Even in the blaze, there was light
+        revealing what I had done,
+        and what must be done differently next time.
+
+        So I stand in the embers, unafraid,
+        learning to tend the fire,
+        not to be consumed,
+        but to keep it alive
+        gentle, steady, and true.
+    </div>
+</div>
+
+<div class="flowers">
+    <div class="flower" onclick="alert('A rose for you! 🌹')">🌹</div>
+</div>
+
+<div class="interactive">
+    <button onclick="changeBackground()">Ignite the Warmth</button>
+    <button onclick="showHearts()">Sprinkle Hearts</button>
+</div>
+
+</div>
+
+<footer>
+    <p>Edzel Urbano</p>
+</footer>
+
+<script>
+        function changeBackground() {
+            document.body.style.background = 'linear-gradient(135deg, #FF6347, #FFD700)';
+            setTimeout(() => {
+                document.body.style.background = 'linear-gradient(135deg, #8B0000, #000000)';
+            }, 3000);
+        }
+
+        function showHearts() {
+            for (let i = 0; i < 10; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '❤️';
+                heart.style.position = 'absolute';
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.top = '100vh';
+                heart.style.fontSize = '2em';
+                heart.style.animation = 'fall 3s linear';
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), 3000);
+            }
+        }
+
+        document.getElementById('imageInput').addEventListener('change', function(event) {
+            const files = event.target.files;
+            const container = document.getElementById('imageContainer');
+            for (let file of files) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const img = document.createElement('img');
+                    img.src = e.target.result;
+                    img.className = 'uploadedImage';
+                    container.appendChild(img);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+        const style = document.createElement('style');
+        style.innerHTML = `
+            @keyframes fall {
+                to {
+                    transform: translateY(-100vh);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
